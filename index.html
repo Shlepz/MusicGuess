@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>MusicGuess</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 850px;
+            margin: 40px auto;
+            background: #121212;
+            color: #fff;
+            text-align: center;
+        }
+
+        input,
+        button {
+            padding: 10px 14px;
+            font-size: 16px;
+            border-radius: 6px;
+            border: none;
+            margin: 4px;
+        }
+
+        input {
+            width: 240px;
+        }
+
+        button {
+            background: #333;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #555;
+        }
+
+        #status {
+            margin: 15px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1.5fr repeat(6, 1fr);
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .header div {
+            font-size: 12px;
+            color: #aaa;
+            text-transform: uppercase;
+        }
+
+        .cell {
+            padding: 12px 6px;
+            border-radius: 6px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .name {
+            background: #2a2a2a;
+        }
+
+        .correct {
+            background: #2e9e4f;
+        }
+
+        .partial {
+            background: #c99a1e;
+        }
+
+        .incorrect {
+            background: #444;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <h1 id='title'>MusicGuess</h1>
+    <input id='artist_input' list='artists_list'>
+    <datalist id='artists_list'></datalist>
+    <button id='give_up'>Сдаться</button>
+    <button id='guess'>Угадать</button>
+    <button id='new_game'>Новая Игра</button>
+    <div id='status'></div>
+
+    <div class="row header">
+        <div>Артист</div>
+        <div>Жанр</div>
+        <div>Страна</div>
+        <div>Пол</div>
+        <div>Группа</div>
+        <div>Популярность</div>
+        <div>Пик</div>
+    </div>
+
+    <div id='results'></div>
+
+    <script>
+        const API = 'http://127.0.0.1:8000';
+
+        async function loadArtists() {
+            const response = await fetch(API + '/artists')
+            const artists = await response.json()
+            const list = document.getElementById('artists_list')
+
+            for (const artist of artists) {
+                const option = document.createElement('option')
+                option.value = artist
+                list.appendChild(option)
+            }
+        }
+        loadArtists();
+
+        document.getElementById('guess').addEventListener('click', async () => {
+            const input = document.getElementById('artist_input');
+            const word = input.value;
+
+            const response = await fetch(API + '/guess?name=' + encodeURIComponent(word), {
+                method: 'POST'
+            });
+
+            const data = await response.json();
+            const status = document.getElementById('status');
+
+            if (!response.ok) {
+                status.textContent = data.detail;
+                return;
+            }
+            status.textContent = '';
+
+            const row = document.createElement('div');
+            row.className = 'row';
+
+            const nameCell = document.createElement('div');
+            nameCell.className = 'cell name';
+            nameCell.textContent = data.artist.name;
+            row.appendChild(nameCell);
+
+            const fields = ['genre', 'country', 'gender', 'isGroup', 'popularity', 'peakYears'];
+            for (const field of fields) {
+                const cell = document.createElement('div');
+                cell.className = 'cell ' + data.result[field];
+                const val = data.artist[field];
+                cell.textContent = val === true ? 'Да' : val === false ? 'Нет' : val;
+                row.appendChild(cell);
+            }
+
+            document.getElementById('results').appendChild(row);
+
+
+            if (data.is_win) {
+                status.textContent = 'Победа!';
+            } else if (data.end_game) {
+                status.textContent = 'Проиграл! Это был ' + data.target.name;
+            }
+            input.value = '';
+        });
+        document.getElementById('give_up').addEventListener('click', async () => {
+            const response = await fetch(API + '/give_up', { method: 'POST' });
+            const data = await response.json();
+            document.getElementById('status').textContent = 'Ты сдался :(, это был ' + data.target.name;
+        });
+
+        document.getElementById('new_game').addEventListener('click', async () => {
+            const response = await fetch(API + '/new_game', { method: 'POST' });
+            document.getElementById('results').textContent = '';
+            document.getElementById('status').textContent = '';
+        });
+
+    </script>
+</body>
+
+</html>

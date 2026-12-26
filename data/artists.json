@@ -1,0 +1,252 @@
+[
+    {
+        "name": "MORGENSHTERN",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 980,
+        "peakYears": "2018-2023",
+        "vk": "https://vk.com/artist/morgenshtern"
+    },
+    {
+        "name": "Instasamka",
+        "genre": "Trap/Pop",
+        "country": "Russia",
+        "gender": "Female",
+        "isGroup": false,
+        "popularity": 970,
+        "peakYears": "2019-2023",
+        "vk": "https://vk.com/artist/instasamka"
+    },
+    {
+        "name": "Macan",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 960,
+        "peakYears": "2020-2023",
+        "vk": "https://vk.com/artist/macan"
+    },
+    {
+        "name": "Oxxxymiron",
+        "genre": "Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 950,
+        "peakYears": "2010-2023",
+        "vk": "https://vk.com/artist/oxxxymiron"
+    },
+    {
+        "name": "Miyagi & Эндшпиль",
+        "genre": "Reggae/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": true,
+        "popularity": 940,
+        "peakYears": "2015-2023",
+        "vk": "https://vk.com/artist/miyagi_endshpil"
+    },
+    {
+        "name": "Soda Luv",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 930,
+        "peakYears": "2019-2023",
+        "vk": "https://vk.com/artist/sodaluv"
+    },
+    {
+        "name": "Scally Milano",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 920,
+        "peakYears": "2018-2023",
+        "vk": "https://vk.com/artist/scallymilano"
+    },
+    {
+        "name": "Friendly Thug 52 Ngg",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 910,
+        "peakYears": "2020-2023",
+        "vk": "https://vk.com/artist/friendlythug52ngg"
+    },
+    {
+        "name": "OG Buda",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 900,
+        "peakYears": "2019-2023",
+        "vk": "https://vk.com/artist/ogbuda"
+    },
+    {
+        "name": "Big Baby Tape",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 890,
+        "peakYears": "2018-2023",
+        "vk": "https://vk.com/artist/bigbabytape"
+    },
+    {
+        "name": "Akon",
+        "genre": "R&B/Pop",
+        "country": "USA",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 880,
+        "peakYears": "2004-2023",
+        "vk": "https://vk.com/artist/akon"
+    },
+    {
+        "name": "50 Cent",
+        "genre": "Hip-Hop",
+        "country": "USA",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 870,
+        "peakYears": "2003-2023",
+        "vk": "https://vk.com/artist/50cent"
+    },
+    {
+        "name": "Kanye West",
+        "genre": "Hip-Hop",
+        "country": "USA",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 860,
+        "peakYears": "2004-2023",
+        "vk": "https://vk.com/artist/kanyewest"
+    },
+    {
+        "name": "Eminem",
+        "genre": "Hip-Hop",
+        "country": "USA",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 850,
+        "peakYears": "1999-2023",
+        "vk": "https://vk.com/artist/eminem"
+    },
+    {
+        "name": "Anna Asti",
+        "genre": "Pop",
+        "country": "Russia",
+        "gender": "Female",
+        "isGroup": false,
+        "popularity": 840,
+        "peakYears": "2020-2023",
+        "vk": "https://vk.com/artist/annaasti"
+    },
+    {
+        "name": "Markul",
+        "genre": "Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 830,
+        "peakYears": "2016-2023",
+        "vk": "https://vk.com/artist/markul"
+    },
+    {
+        "name": "Heronwater",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 820,
+        "peakYears": "2021-2023",
+        "vk": "https://vk.com/artist/heronwater"
+    },
+    {
+        "name": "A.V.G",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 810,
+        "peakYears": "2020-2023",
+        "vk": "https://vk.com/artist/avg"
+    },
+    {
+        "name": "Jakone",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 800,
+        "peakYears": "2019-2023",
+        "vk": "https://vk.com/artist/jakone"
+    },
+    {
+        "name": "Xcho",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 790,
+        "peakYears": "2020-2023",
+        "vk": "https://vk.com/artist/xcho"
+    },
+    {
+        "name": "Pharaoh",
+        "genre": "Trap/Hip-Hop",
+        "country": "Russia",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 780,
+        "peakYears": "2015-2023",
+        "vk": "https://vk.com/artist/pharaoh"
+    },
+    {
+        "name": "Lana Del Rey",
+        "genre": "Indie-Pop",
+        "country": "USA",
+        "gender": "Female",
+        "isGroup": false,
+        "popularity": 770,
+        "peakYears": "2011-2023",
+        "vk": "https://vk.com/artist/lanadelrey"
+    },
+    {
+        "name": "The Weeknd",
+        "genre": "R&B/Pop",
+        "country": "Canada",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 760,
+        "peakYears": "2010-2023",
+        "vk": "https://vk.com/artist/theweeknd"
+    },
+    {
+        "name": "Travis Scott",
+        "genre": "Hip-Hop",
+        "country": "USA",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 750,
+        "peakYears": "2012-2023",
+        "vk": "https://vk.com/artist/travisscott"
+    },
+    {
+        "name": "Drake",
+        "genre": "Hip-Hop",
+        "country": "Canada",
+        "gender": "Male",
+        "isGroup": false,
+        "popularity": 740,
+        "peakYears": "2009-2023",
+        "vk": "https://vk.com/artist/drake"
+    }
+]
